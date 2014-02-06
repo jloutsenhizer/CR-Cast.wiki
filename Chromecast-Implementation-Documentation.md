@@ -37,6 +37,7 @@ Where `idle_screen_app` is the app ID of the default app to show when no other a
 
 ### Receiver App Definition
 The receiver app definition has many optional fields and the meaning of all of them is not yet known, and some may be no longer used:
+
     {
     "use_channel":<boolean>
     "allow_empty_post_data":<boolean>

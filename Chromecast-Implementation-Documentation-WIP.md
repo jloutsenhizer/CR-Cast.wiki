@@ -51,3 +51,8 @@ The receiver app definition has many optional fields and the meaning of all of t
     "display_name":<string>
     }
 
+The `app_id` field is required for all chromecast apps. Each app must also either have `url` or `command_line` and `dial_info`. `url` is the URL to load in the browser to run the app, and `command_line` is a command that is executed to run the app if it is a separate executable. The only known receiver app to used `command_line` is the Netflix app. All receiver apps made after the initial release of the Google Cast SDK.
+
+A special url is used for the homescreen and it starts with `chrome://home` this is used to load the homescreen app, it used to load a specified URL but it is now hardcoded to be:
+
+https://clients3.google.com/cast/chromecast/home/v/c9541b08

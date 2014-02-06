@@ -36,3 +36,17 @@ An app list is given in the following JSON format:
 Where `idle_screen_app` is the app ID of the default app to show when no other app is loaded. So far this has always been: `00000000-0000-0000-0000-000000000000`
 
 ### Receiver App Definition
+The receiver app definition has many optional fields and the meaning of all of them is not yet known, and some may be no longer used:
+    {
+    "use_channel":<boolean>
+    "allow_empty_post_data":<boolean>
+    "app_id":<string>
+    "url":<url-string>
+    "dial_enabled":<boolean>
+    "allow_restart":<boolean>
+    "dial_info":<string>
+    "command_line":<string>
+    "uses_ipc":<boolean>
+    "display_name":<string>
+    }
+

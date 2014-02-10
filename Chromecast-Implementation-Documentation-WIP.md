@@ -1,4 +1,13 @@
 This page will be used to document the different aspects of how the Chromecast Device works and what is needed to create an implementation
+
+### Components
+Chromecasts use a number of services and mechanisms to make them function. The following is needed for a functioning implementation of a Chromecast:
+* [DIAL and mDNS Discovery protocols](#wiki-dialssdp) 
+* Webserver running on port 8008 with Websocket support
+* HTTP client to retrieve receiver [app information](#wiki-obtaining-receiver-app-list)
+* A Web Browser Implementation to run the apps
+* An implementation of "casts://" protocol running on port 8009
+
 ### Discovery
 Two protocols are implemented on Chromecast to support discovery, the first is an implementation of the [DIAL Protocol over SSDP](#wiki-dialssdp). This is the primary system used for the old v1 of Google Cast SDK. The second protocol implemented is an [mDNS](#wiki-mdns) server. This is the primary way of discovering a Chromecast that supports the v2 API.
 

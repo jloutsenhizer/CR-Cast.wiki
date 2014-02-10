@@ -1,4 +1,7 @@
 This page will be used to document the different aspects of how the Chromecast Device works and what is needed to create an implementation
+### Discovery
+Two protocols are implemented on Chromecast to support discovery, the first is an implementation of the [http://www.dial-multiscreen.org/](DIAL Protocol over SSDP). This is the primary system used for the old v1 of Google Cast SDK. The second protocol implemented is an [http://www.multicastdns.org/](mDNS) server. This is the primary way of discovering a Chromecast that supports the v2 API.
+
 ### Obtaining Receiver App List
 In older versions of the Chromecast firmware, the applist was obtained from: 
 

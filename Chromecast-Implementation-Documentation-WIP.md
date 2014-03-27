@@ -32,7 +32,7 @@ Chromecasts respond to the following search queries: `urn:dial-multiscreen-org:s
 
 Where `{uuid}` is the Chromecast's uuid, `{currentDate}` is the current date, `{localIP}` is the local IP address of the Chromecast on the network, and `{ST}` is the search term used.
 
-Additionally, on the Chromecast's webserver the following should be returned at the url `/ssdp/device-desc`:
+Additionally, on the Chromecast's webserver the following should be returned at the url `/ssdp/device-desc.xml`:
 
     <?xml version="1.0"?>
     <root xmlns="urn:schemas-upnp-org:device-1-0">
